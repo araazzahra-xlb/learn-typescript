@@ -8,7 +8,7 @@
  * | Overtime Hours | 12      |
  * | Overtime Rate  | 50000   |
  *
- * 
+ *
  * The company has the following policy:
  * Employees who work more than 10 overtime hours receive an additional Rp300,000 performance bonus.
  * Otherwise, no bonus is given.
@@ -17,3 +17,25 @@
  * - Bonus
  * - Final salary
  */
+const employeeName = `Dimas`;
+const basicSalary = 5000000;
+const overtimeHours = 12;
+const overtimeRate = 50000;
+const everyThreeHours = 30000;
+
+const overtimePay = overtimeHours * overtimeRate;
+const additional = (overtimeHours / 3) * everyThreeHours;
+
+let bonus = 0;
+
+if (overtimeHours > 10) {
+  bonus = 300000;
+}
+
+let finalSalary = basicSalary + overtimePay + bonus + additional;
+
+console.log("Employee Name:", employeeName);
+console.log("Overtime Pay:", overtimePay);
+console.log("Bonus:", bonus);
+console.log("Additional:", additional);
+console.log("Final Salary:", finalSalary);

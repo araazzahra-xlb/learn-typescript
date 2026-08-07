@@ -14,3 +14,21 @@
  *  - Final payment
  * 2. Display the calculation results.
  */
+
+const friedRicePrice = 18000;
+const friedRiceQuantity = 3;
+
+const mineralWaterPrice = 5000;
+const mineralWaterQuantity = 2;
+
+const discount = 10000;
+
+const totalFoodPrice = friedRicePrice * friedRiceQuantity;
+const totalDrinkPrice = mineralWaterPrice * mineralWaterQuantity;
+const grandTotal = totalFoodPrice + totalDrinkPrice;
+const finalPayment = grandTotal - discount;
+
+console.log(`Total Food Price: `, totalFoodPrice);
+console.log(`Total Drink Price: `, totalDrinkPrice);
+console.log(`Grand Total: `, grandTotal);
+console.log(`Final Payment: `, finalPayment);

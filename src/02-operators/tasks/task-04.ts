@@ -22,3 +22,46 @@
  *  - Calculate the final payment.
 
  */
+
+const keyboardPrice = 850000;
+const keyboardQty = 1;
+
+const wirelessMousePrice = 275000;
+const wirelessMouseQty = 2;
+
+const mousePadPrice = 120000;
+const mousePadQty = 1;
+
+const isPremiumMember = true;
+
+const subTotal =
+  keyboardPrice * keyboardQty +
+  wirelessMousePrice * wirelessMouseQty +
+  mousePadPrice * mousePadQty;
+
+let totalItems = 0;
+
+totalItems++;
+totalItems++;
+totalItems++;
+totalItems++;
+
+let discount = 0;
+
+if (subTotal > 1000000) {
+  discount = subTotal * 0.1;
+}
+
+let shippingCost = 0;
+
+if (isPremiumMember) {
+  shippingCost = 0;
+}
+
+const finalPayment = subTotal + discount + shippingCost;
+
+console.log(`subTotal: `, subTotal);
+console.log(`Total Items: `, totalItems);
+console.log(`Total Items: `, totalItems);
+console.log(`Discount: `, discount);
+console.log(`Final Payment: `, finalPayment);

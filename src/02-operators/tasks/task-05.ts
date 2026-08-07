@@ -6,7 +6,7 @@
  * - The student has participated in at least 3 competitions
  * - The student has no disciplinary violations
  * - The student has completed all administrative documents.
- * 
+ *
  * The admissions office receives the following student information.
  * | Information             | Value      |
  * | ----------------------- | ---------- |
@@ -16,16 +16,16 @@
  * | Competition Count       | 4          |
  * | Has Disciplinary Record | No         |
  * | Documents Complete      | Yes        |
- * 
+ *
  * If the student qualifies:
  *  - Scholarship Amount = Rp12,000,000
- * 
+ *
  * Otherwise:
  *  - Scholarship Amount = Rp0
- * 
- * Finally, the system should also calculate how much funding remains if the 
+ *
+ * Finally, the system should also calculate how much funding remains if the
  * university has a total scholarship budget of Rp500,000,000.
- * 
+ *
  * Task:
  * - Evaluate every requirement using comparison operators.
  * - Combine all conditions using logical operators.
@@ -33,3 +33,40 @@
  * - Calculate the remaining scholarship budget.
  * - Display whether the student is accepted.
  */
+
+const studentName = `Alya Putri`;
+const gpa = 3.89;
+const familyIncome = 4200000;
+const competitionCount = 4;
+const isDisciplinaryRecord = false;
+const isDocumentComplete = true;
+
+const scholarshipBudget = 50000000;
+
+const gpaRequirement = gpa >= 3.75;
+const incomeRequirement = familyIncome < 5000000;
+const CompetitionRequierement = competitionCount >= 3;
+const disciplintRequirement = !isDisciplinaryRecord;
+const documentRequirement = isDocumentComplete;
+
+const isAccepted =
+  gpaRequirement &&
+  incomeRequirement &&
+  CompetitionRequierement &&
+  disciplintRequirement &&
+  documentRequirement;
+
+let scholarshipAmount = 0;
+
+if (isAccepted) {
+  scholarshipAmount = 12000000;
+} else {
+  scholarshipAmount = 0;
+}
+
+const remainingBudget = scholarshipBudget - scholarshipAmount;
+
+console.log(`Student Name:`, studentName);
+console.log(`Scholarship Accepted Status:`, isAccepted);
+console.log(`Scholarship Amount:`, scholarshipAmount);
+console.log(`Scholarship Remaining Budget:`, remainingBudget);

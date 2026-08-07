@@ -14,3 +14,14 @@
  * Task: Store and display the result in a variable named "isEligible"
 
  */
+
+const finalScore = 82;
+const attendance = 94;
+const tuitionFees = true;
+
+const conditions = finalScore >= 75 && attendance >= 94;
+tuitionFees;
+
+console.log(`Final Score: `, finalScore);
+console.log(`Attendance: `, attendance);
+console.log(`Tuition Fees: `, attendance);
